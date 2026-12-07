@@ -182,12 +182,6 @@ fun EnderecoSection(
                 Text("Conectar")
             }
         }
-
-        Text(
-            text = "Wokwi + emulador: 10.0.2.2:8180 • ESP32 real: IP do ESP32 (ex.: 192.168.0.50:80)",
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
     }
 }
 
