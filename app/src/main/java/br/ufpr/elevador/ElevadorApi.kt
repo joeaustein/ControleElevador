@@ -49,8 +49,8 @@ object ElevadorApi {
         val connection = url.openConnection() as HttpURLConnection
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 1500
-            connection.readTimeout = 1500
+            connection.connectTimeout = 5000
+            connection.readTimeout = 5000
             connection.doInput = true
 
             val code = connection.responseCode
@@ -72,8 +72,8 @@ object ElevadorApi {
         val connection = url.openConnection() as HttpURLConnection
         try {
             connection.requestMethod = "POST"
-            connection.connectTimeout = 2000
-            connection.readTimeout = 2000
+            connection.connectTimeout = 5000
+            connection.readTimeout = 5000
             connection.doInput = true
             connection.doOutput = false
 
